@@ -8,4 +8,5 @@ http://web.archive.org/web/20121209040419/http://entesla.com/entuino-arduino-atm
 ***
 ## Setting in IDE
 When using eNTuino with the Arduino IDE select `Arduino Duemilanowe w/ Atmega328 `in the board list as shown below
+
 ![Alternate text](http://web.archive.org/web/20121209040419im_/http://entesla.com/image/data/entuino%20328%20board.jpg)
